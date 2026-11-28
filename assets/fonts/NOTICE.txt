@@ -1,0 +1,5 @@
+IBM Plex Sans and IBM Plex Sans Condensed
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex".
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
+Source: https://github.com/IBM/plex
+These files are the latin, latin-ext and vietnamese subsets served by Google Fonts, stored here so the site makes no third-party requests.

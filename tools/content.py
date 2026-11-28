@@ -32,7 +32,7 @@ EXPERIENCE = [
   {
     'company': 'Cloudsky', 'date': ('Sep 2023 – Present', '09/2023 – nay'),
     'role': ('Senior Full-stack Developer', 'Senior Full-stack Developer'),
-    'meta': ('Outsourcing · Remote', 'Gia công phần mềm · Từ xa'),
+    'meta': ('Outsourcing company, remote', 'Công ty gia công phần mềm, làm từ xa'),
     'projects': [
       {
         'name': ('POS and payment platform for restaurants and retail in Japan', 'Nền tảng POS và thanh toán cho nhà hàng và bán lẻ tại Nhật'),
@@ -83,7 +83,7 @@ EXPERIENCE = [
   {
     'company': 'RICH Payment Solutions', 'date': ('Sep 2022 – Aug 2023', '09/2022 – 08/2023'),
     'role': ('Senior Full-stack Developer', 'Senior Full-stack Developer'),
-    'meta': ('Product company · Remote', 'Công ty sản phẩm · Từ xa'),
+    'meta': ('Product company, remote', 'Công ty sản phẩm, làm từ xa'),
     'projects': [
       {
         'name': ('POS platform for nail salons in the US', 'Nền tảng POS cho các salon làm móng tại Mỹ'),
@@ -103,7 +103,7 @@ EXPERIENCE = [
   {
     'company': 'TMA Solutions', 'date': ('Jun 2020 – Aug 2022', '06/2020 – 08/2022'),
     'role': ('Full-stack Developer', 'Full-stack Developer'),
-    'meta': ('Outsourcing · Onsite', 'Gia công phần mềm · Tại văn phòng'),
+    'meta': ('Outsourcing company, onsite', 'Công ty gia công phần mềm, làm tại văn phòng'),
     'projects': [
       {
         'name': ('CRM for a US franchise fitness chain', 'CRM cho một chuỗi phòng tập nhượng quyền tại Mỹ'),
@@ -134,12 +134,12 @@ SIDE = [
 ]
 
 EDU = ('Industrial University of Ho Chi Minh City (IUH)', 'Đại học Công nghiệp Thành phố Hồ Chí Minh (IUH)',
-       'Software Engineering · 2016 – 2020', 'Kỹ thuật phần mềm · 2016 – 2020')
+       'Software Engineering, 2016 – 2020', 'Kỹ thuật phần mềm, 2016 – 2020')
 
 T = {
   'en': {
     'file': 'index.html', 'path': '/', 'lang': 'en', 'self': 'English', 'other': 'vi',
-    'name': 'Nguyen Quang', 'title': 'Nguyen Quang · Senior Full-stack Developer',
+    'name': 'Nguyen Quang', 'title': 'Nguyen Quang, Senior Full-stack Developer',
     'desc': 'Senior full-stack developer in Vietnam with six years of experience building web, backend and payment systems on AWS and Azure.',
     'skip': 'Skip to content', 'aria_lang': 'Language', 'eyebrow': 'Vietnam', 'role': 'Senior Full-stack Developer',
     'lead': 'Six years of experience building web, backend and payment systems end to end with TypeScript, Go and Python, on AWS and Azure.',
@@ -149,10 +149,14 @@ T = {
     'domains_h': 'Domain expertise', 'skills_h': 'Technical skills', 'exp_h': 'Experience', 'side_h': 'Side projects', 'edu_h': 'Education',
     'contact_h': 'Contact', 'contact': 'The best way to reach me is LinkedIn.',
     'foot': '© 2026 Nguyen Quang', 'tech': 'Tech',
+    'location': 'Based in Vietnam', 'cta_li': 'Message me on LinkedIn', 'cta_gh': 'See my code on GitHub',
+    'present': 'Present', 'nav_h': 'Sections',
+    'trace_cap': 'One card payment, traced from the terminal to settlement.',
+    'trace': ['Payment terminal', 'Card payment service', 'Payment gateway', 'QR or card provider', 'Webhook to the terminal', 'Settlement files (SFTP)'],
   },
   'vi': {
     'file': 'vi/index.html', 'path': '/vi/', 'lang': 'vi', 'self': 'Tiếng Việt', 'other': 'en',
-    'name': 'Nguyễn Quang', 'title': 'Nguyễn Quang · Senior Full-stack Developer',
+    'name': 'Nguyễn Quang', 'title': 'Nguyễn Quang, Senior Full-stack Developer',
     'desc': 'Lập trình viên full-stack cấp cao tại Việt Nam, sáu năm kinh nghiệm xây dựng hệ thống web, backend và thanh toán trên AWS và Azure.',
     'skip': 'Bỏ qua, đến nội dung chính', 'aria_lang': 'Ngôn ngữ', 'eyebrow': 'Việt Nam', 'role': 'Senior Full-stack Developer',
     'lead': 'Sáu năm kinh nghiệm xây dựng hệ thống web, backend và thanh toán từ đầu đến cuối bằng TypeScript, Go và Python, trên AWS và Azure.',
@@ -162,5 +166,9 @@ T = {
     'domains_h': 'Lĩnh vực chuyên môn', 'skills_h': 'Kỹ năng kỹ thuật', 'exp_h': 'Kinh nghiệm', 'side_h': 'Dự án cá nhân', 'edu_h': 'Học vấn',
     'contact_h': 'Liên hệ', 'contact': 'Cách tốt nhất để liên lạc với tôi là qua LinkedIn.',
     'foot': '© 2026 Nguyễn Quang', 'tech': 'Công nghệ',
+    'location': 'Làm việc tại Việt Nam', 'cta_li': 'Nhắn tôi qua LinkedIn', 'cta_gh': 'Xem mã nguồn trên GitHub',
+    'present': 'Nay', 'nav_h': 'Các mục',
+    'trace_cap': 'Một giao dịch thẻ, được truy vết từ máy thanh toán đến đối soát.',
+    'trace': ['Máy thanh toán', 'Dịch vụ thanh toán thẻ', 'Cổng thanh toán', 'Nhà cung cấp QR hoặc thẻ', 'Webhook về máy thanh toán', 'Tệp đối soát (SFTP)'],
   },
 }
