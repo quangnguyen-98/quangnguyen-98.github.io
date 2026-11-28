@@ -1,0 +1,92 @@
+/* Personal site of Nguyen Quang. System fonts only, no external requests. */
+:root {
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --text: #101828;
+  --muted: #546072;
+  --line: #dfe4ee;
+  --accent: #3b5bdb;
+  --accent-ink: #ffffff;
+  --accent-soft: #e8edff;
+  --radius: 14px;
+  --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1020;
+    --surface: #121a30;
+    --text: #e6eaf5;
+    --muted: #9aa6bf;
+    --line: #243051;
+    --accent: #8da2fb;
+    --accent-ink: #0b1020;
+    --accent-soft: #1a2547;
+  }
+}
+* { box-sizing: border-box; }
+html { color-scheme: light dark; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1.0625rem/1.65 var(--font);
+}
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: var(--accent-ink); padding: 0.6rem 1rem; z-index: 10; }
+.skip:focus { left: 1rem; top: 1rem; }
+.wrap { width: min(100% - 2rem, 62rem); margin-inline: auto; }
+
+header.top { padding-block: 1.25rem; }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.mark {
+  display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 10px;
+  background: var(--accent); color: var(--accent-ink); font: 700 0.95rem/1 var(--mono); letter-spacing: -0.02em; text-decoration: none;
+}
+.lang { display: flex; gap: 0.25rem; font-size: 0.9375rem; }
+.lang a, .lang span { padding: 0.35rem 0.7rem; border-radius: 999px; text-decoration: none; color: var(--muted); }
+.lang [aria-current="true"] { background: var(--accent-soft); color: var(--text); font-weight: 600; }
+.lang a:hover { color: var(--text); background: var(--accent-soft); }
+
+.hero { padding-block: clamp(3rem, 9vw, 6.5rem) clamp(2.5rem, 6vw, 4rem); }
+.eyebrow { margin: 0 0 1rem; font: 500 0.875rem/1 var(--mono); color: var(--accent); letter-spacing: 0.04em; text-transform: uppercase; }
+h1 { margin: 0; font-size: clamp(2.6rem, 8vw, 4.75rem); line-height: 1.02; letter-spacing: -0.035em; font-weight: 750; }
+.role { margin: 0.6rem 0 0; font-size: clamp(1.3rem, 3.4vw, 1.75rem); color: var(--muted); font-weight: 500; letter-spacing: -0.01em; }
+.lead { max-width: 40rem; margin: 1.75rem 0 0; font-size: 1.1875rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.btn {
+  display: inline-flex; align-items: center; min-height: 2.9rem; padding: 0 1.25rem; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--text); text-decoration: none; font-weight: 600;
+}
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.primary:hover { filter: brightness(1.06); }
+
+section { padding-block: clamp(2rem, 5vw, 3.25rem); border-top: 1px solid var(--line); }
+h2 { margin: 0 0 1.5rem; font-size: 0.875rem; font: 600 0.875rem/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.4rem 1.4rem 1.5rem; }
+.card h3 { margin: 0 0 0.5rem; font-size: 1.2rem; letter-spacing: -0.01em; }
+.card p { margin: 0; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.55rem; padding: 0; margin: 0; list-style: none; }
+.chips li { padding: 0.4rem 0.85rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 0.975rem; }
+.about p { max-width: 42rem; margin: 0 0 1rem; }
+.about p:last-child { margin-bottom: 0; }
+.contact-list { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+footer { padding-block: 2rem 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
+
+@media (max-width: 30rem) {
+  body { font-size: 1rem; }
+  .btn { flex: 1 1 100%; justify-content: center; }
+}
+@media print {
+  :root { --bg: #fff; --surface: #fff; --text: #000; --muted: #333; --line: #bbb; --accent: #1a3fb0; }
+  body { font-size: 11pt; }
+  header.top .lang, .skip, .actions { display: none; }
+  .hero { padding-block: 0 1rem; }
+  section { padding-block: 1rem; break-inside: avoid; }
+  a { color: #000; }
+  .card, .chips li { border-color: #999; }
+}

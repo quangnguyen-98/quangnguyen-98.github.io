@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quangnguyen-98.github.io/sitemap.xml
